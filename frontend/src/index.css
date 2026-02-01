@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Dark theme (default) */
+:root {
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --bg-tertiary: #374151;
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --border-color: #4b5563;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.active hr{
+    @apply block;
+}
+::-webkit-scrollbar{
+    width: 0px;
+}
+
+.par:hover > strong{
+    color: white;
+}
+.bor-class:nth-child(3){
+    border: 1px solid black;
+}
+@media only screen and (max-width:768px){
+    .active p {
+        @apply text-white bg-[var(--primary)]
+    }
+}
